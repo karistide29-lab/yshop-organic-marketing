@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Y SHOP — Mode &amp; Élégance · Côte d'Ivoire</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#3d7a52;--green-light:#4e9b68;--green-dark:#2a5538;
+  --gold:#c9a227;--gold-light:#e8be45;
+  --bg:#080c0a;--card:#0f1712;--card2:#131a16;
+  --border:rgba(255,255,255,0.07);--border2:rgba(77,155,104,0.3);
+  --text:#f0f0f0;--muted:#7a8a80;--muted2:#4a5a50;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}
+.bg-mesh{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bg-mesh::before{content:'';position:absolute;width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(circle,rgba(61,122,82,0.18) 0%,transparent 70%);
+  top:-150px;left:-100px;animation:float1 8s ease-in-out infinite}
+.bg-mesh::after{content:'';position:absolute;width:400px;height:400px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,162,39,0.1) 0%,transparent 70%);
+  bottom:-100px;right:-50px;animation:float2 10s ease-in-out infinite}
+@keyframes float1{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,40px)}}
+@keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(-20px,-30px)}}
+.wrapper{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:0 16px 60px}
+</style>
+<style>
+.hero{padding:48px 0 32px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(61,122,82,0.15);
+  border:1px solid rgba(61,122,82,0.4);border-radius:30px;padding:6px 16px;font-size:12px;
+  color:#6fcf97;font-weight:600;letter-spacing:1px;text-transform:uppercase;
+  margin-bottom:20px;animation:fadeDown 0.6s ease both}
+.pulse{width:8px;height:8px;border-radius:50%;background:#6fcf97;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(111,207,151,0.5)}70%{box-shadow:0 0 0 8px rgba(111,207,151,0)}}
+.logo-ring{position:relative;display:inline-block;margin-bottom:20px;animation:fadeDown 0.7s ease both 0.1s}
+.logo-ring::before{content:'';position:absolute;inset:-8px;border-radius:50%;
+  border:2px solid rgba(61,122,82,0.4);animation:spin 8s linear infinite}
+.logo-ring::after{content:'';position:absolute;inset:-16px;border-radius:50%;
+  border:1px solid rgba(201,162,39,0.2);animation:spin 12s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.logo-circle{width:88px;height:88px;border-radius:50%;
+  background:linear-gradient(135deg,var(--green-light),var(--green-dark));
+  display:flex;align-items:center;justify-content:center;
+  font-size:32px;font-weight:900;color:#fff;letter-spacing:-1px;
+  box-shadow:0 0 40px rgba(61,122,82,0.5)}
+.brand{font-size:30px;font-weight:900;letter-spacing:3px;color:#fff;
+  margin-bottom:4px;animation:fadeDown 0.8s ease both 0.2s}
+.brand span{background:linear-gradient(90deg,#6fcf97,var(--gold-light));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.brand-sub{font-size:13px;color:var(--muted);font-weight:400;line-height:1.6;
+  animation:fadeDown 0.9s ease both 0.3s;margin-bottom:6px}
+.stars{color:var(--gold-light);font-size:14px;letter-spacing:2px;animation:fadeDown 0.9s ease both 0.35s}
+.stars span{color:var(--muted);font-size:12px;font-weight:500;margin-left:6px}
+.proof-bar{display:flex;justify-content:center;gap:0;margin:24px 0 0;animation:fadeUp 1s ease both 0.4s}
+.proof-item{flex:1;text-align:center;padding:14px 8px;background:var(--card);border:1px solid var(--border)}
+.proof-item:first-child{border-radius:14px 0 0 14px}
+.proof-item:last-child{border-radius:0 14px 14px 0}
+.proof-num{font-size:18px;font-weight:800;color:#fff}
+.proof-num.green{color:#6fcf97}
+.proof-num.gold{color:var(--gold-light)}
+.proof-label{font-size:10px;color:var(--muted);margin-top:2px;text-transform:uppercase;letter-spacing:0.5px}
+</style>
+<style>
+.cta-main{display:flex;align-items:center;justify-content:space-between;width:100%;
+  padding:18px 22px;border-radius:16px;
+  background:linear-gradient(135deg,var(--green-light),var(--green-dark));
+  color:#fff;text-decoration:none;font-size:15px;font-weight:700;margin:28px 0 8px;
+  box-shadow:0 8px 32px rgba(61,122,82,0.4),inset 0 1px 0 rgba(255,255,255,0.15);
+  transition:transform 0.2s,box-shadow 0.2s;position:relative;overflow:hidden;
+  animation:fadeUp 0.8s ease both 0.5s}
+.cta-main::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent);
+  animation:shimmer 3s infinite}
+@keyframes shimmer{0%{left:-100%}100%{left:100%}}
+.cta-main:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(61,122,82,0.55)}
+.cta-left{display:flex;align-items:center;gap:12px}
+.cta-emoji{font-size:22px}
+.cta-title{font-size:15px;font-weight:700}
+.cta-desc{font-size:11px;opacity:0.8;font-weight:400}
+.cta-arrow{font-size:22px;opacity:0.8}
+.cta-urgency{background:rgba(201,162,39,0.12);border:1px solid rgba(201,162,39,0.3);
+  border-radius:10px;padding:10px 16px;text-align:center;font-size:12px;color:var(--gold-light);
+  font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:28px}
+.section-title{font-size:11px;font-weight:700;letter-spacing:2.5px;color:var(--muted2);
+  text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.section-title::after{content:'';flex:1;height:1px;background:var(--border)}
+.link-card{display:flex;align-items:center;gap:14px;padding:15px 16px;border-radius:14px;
+  background:var(--card);border:1px solid var(--border);color:var(--text);
+  text-decoration:none;margin-bottom:9px;transition:all 0.2s;position:relative;overflow:hidden}
+.link-card:hover{background:var(--card2);border-color:var(--border2);transform:translateX(5px)}
+.link-card:active{transform:translateX(3px) scale(0.99)}
+.card-icon{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;
+  justify-content:center;font-size:21px;flex-shrink:0}
+.ic-service{background:linear-gradient(135deg,rgba(255,193,7,0.15),rgba(255,193,7,0.05));border:1px solid rgba(255,193,7,0.2)}
+.ic-wa{background:linear-gradient(135deg,rgba(37,211,102,0.15),rgba(37,211,102,0.05));border:1px solid rgba(37,211,102,0.2)}
+.ic-ig{background:linear-gradient(135deg,rgba(225,48,108,0.15),rgba(225,48,108,0.05));border:1px solid rgba(225,48,108,0.2)}
+.ic-fb{background:linear-gradient(135deg,rgba(24,119,242,0.15),rgba(24,119,242,0.05));border:1px solid rgba(24,119,242,0.2)}
+.ic-group{background:linear-gradient(135deg,rgba(61,122,82,0.2),rgba(61,122,82,0.05));border:1px solid rgba(61,122,82,0.25)}
+.card-body{flex:1;min-width:0}
+.card-title{font-size:14px;font-weight:600;color:#fff;margin-bottom:2px}
+.card-desc{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card-badge{font-size:9px;font-weight:700;padding:3px 8px;border-radius:6px;text-transform:uppercase;
+  letter-spacing:0.5px;margin-left:auto;margin-right:10px;white-space:nowrap;flex-shrink:0}
+.badge-new{background:rgba(111,207,151,0.15);color:#6fcf97;border:1px solid rgba(111,207,151,0.3)}
+.badge-hot{background:rgba(255,80,80,0.15);color:#ff6b6b;border:1px solid rgba(255,80,80,0.3)}
+.badge-free{background:rgba(201,162,39,0.15);color:var(--gold-light);border:1px solid rgba(201,162,39,0.3)}
+.badge-vip{background:rgba(160,100,255,0.15);color:#b388ff;border:1px solid rgba(160,100,255,0.3)}
+.card-arrow{color:var(--muted2);font-size:18px;flex-shrink:0}
+</style>
+<style>
+.services{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:28px}
+.svc{background:var(--card);border:1px solid var(--border);border-radius:14px;
+  padding:16px 14px;transition:border-color 0.2s,transform 0.2s}
+.svc:hover{border-color:var(--border2);transform:translateY(-2px)}
+.svc-icon{font-size:24px;margin-bottom:8px}
+.svc-name{font-size:12px;font-weight:700;color:#ddd;margin-bottom:4px;line-height:1.3}
+.svc-desc{font-size:10px;color:var(--muted);line-height:1.4}
+.trust-bar{background:var(--card);border:1px solid var(--border);border-radius:14px;
+  padding:16px;margin-bottom:28px;display:flex;align-items:center;gap:14px}
+.trust-icon{font-size:28px;flex-shrink:0}
+.trust-text{font-size:12px;color:var(--muted);line-height:1.5}
+.trust-text strong{color:#fff;font-weight:600}
+.bottom-cta{text-align:center;margin-bottom:24px}
+.bottom-cta a{display:inline-flex;align-items:center;gap:8px;background:transparent;
+  border:1.5px solid var(--green);color:#6fcf97;text-decoration:none;
+  padding:14px 28px;border-radius:12px;font-size:14px;font-weight:600;transition:all 0.2s}
+.bottom-cta a:hover{background:rgba(61,122,82,0.15);transform:scale(1.02)}
+footer{text-align:center;padding-top:4px}
+.footer-logo{font-size:16px;font-weight:800;letter-spacing:2px;margin-bottom:6px}
+.footer-logo span{background:linear-gradient(90deg,#6fcf97,var(--gold-light));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.footer-links{display:flex;justify-content:center;gap:20px;margin-bottom:8px}
+.footer-links a{font-size:11px;color:var(--muted2);text-decoration:none;transition:color 0.2s}
+.footer-links a:hover{color:var(--muted)}
+footer p{font-size:11px;color:var(--muted2)}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.animate{opacity:0;transform:translateY(20px);transition:opacity 0.5s ease,transform 0.5s ease}
+.animate.visible{opacity:1;transform:translateY(0)}
+@media(min-width:500px){.wrapper{padding:0 24px 60px}}
+</style>
+</head>
+<body>
+<div class="bg-mesh"></div>
+<div class="wrapper">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-badge"><span class="pulse"></span>Boutique officielle · CI 🇨🇮</div>
+    <div class="logo-ring">
+      <div class="logo-circle">Y</div>
+    </div>
+    <div class="brand">Y <span>SHOP</span></div>
+    <div class="brand-sub">Mode, style &amp; élégance pour hommes &amp; femmes.<br>Livraison rapide partout en Côte d'Ivoire.</div>
+    <div class="stars">★★★★★ <span>+500 clients satisfaits</span></div>
+    <div class="proof-bar">
+      <div class="proof-item"><div class="proof-num green">500+</div><div class="proof-label">Clients</div></div>
+      <div class="proof-item"><div class="proof-num gold">48h</div><div class="proof-label">Livraison</div></div>
+      <div class="proof-item"><div class="proof-num">100%</div><div class="proof-label">Satisfaction</div></div>
+    </div>
+  </div>
+
+  <!-- CTA PRINCIPAL -->
+  <a class="cta-main" href="https://yshopp.store/collections" target="_blank" rel="noopener">
+    <div class="cta-left">
+      <span class="cta-emoji">🛍️</span>
+      <div>
+        <div class="cta-title">Visiter la Boutique</div>
+        <div class="cta-desc">Découvrir toute la collection</div>
+      </div>
+    </div>
+    <span class="cta-arrow">→</span>
+  </a>
+  <div class="cta-urgency">⚡ Stock limité · Commandez avant épuisement</div>
+
+  <!-- WHATSAPP -->
+  <div class="section-title animate">Contact &amp; Communauté</div>
+
+  <a class="link-card animate" href="https://wa.me/message/KPAXBI3EGUOAC1" target="_blank" rel="noopener">
+    <div class="card-icon ic-service">⭐</div>
+    <div class="card-body">
+      <div class="card-title">Service Client Direct</div>
+      <div class="card-desc">Commander, suivre, poser vos questions</div>
+    </div>
+    <span class="card-badge badge-hot">RAPIDE</span>
+    <span class="card-arrow">›</span>
+  </a>
+
+  <a class="link-card animate" href="https://whatsapp.com/channel/0029Va8vzO63LdQbOM8jxW0t" target="_blank" rel="noopener">
+    <div class="card-icon ic-wa">📢</div>
+    <div class="card-body">
+      <div class="card-title">Canal Officiel WhatsApp</div>
+      <div class="card-desc">Nouveautés &amp; promos en exclusivité</div>
+    </div>
+    <span class="card-badge badge-new">NEW</span>
+    <span class="card-arrow">›</span>
+  </a>
+
+  <a class="link-card animate" href="https://chat.whatsapp.com/LKJJ2NSdQnDJyT4QzfIIwN" target="_blank" rel="noopener">
+    <div class="card-icon ic-group">👥</div>
+    <div class="card-body">
+      <div class="card-title">Groupe Communauté 1</div>
+      <div class="card-desc">Rejoindre la famille Y SHOP</div>
+    </div>
+    <span class="card-badge badge-free">GRATUIT</span>
+    <span class="card-arrow">›</span>
+  </a>
+
+  <a class="link-card animate" href="https://chat.whatsapp.com/DQhp06isnSn0VnDTBy4R2K" target="_blank" rel="noopener">
+    <div class="card-icon ic-group">👥</div>
+    <div class="card-body">
+      <div class="card-title">Groupe Communauté 2</div>
+      <div class="card-desc">Offres VIP &amp; bons plans exclusifs</div>
+    </div>
+    <span class="card-badge badge-vip">VIP</span>
+    <span class="card-arrow">›</span>
+  </a>
+
+  <!-- RÉSEAUX SOCIAUX -->
+  <div class="section-title animate" style="margin-top:24px">Suivez-nous</div>
+
+  <a class="link-card animate" href="https://www.instagram.com/youbishoppp?igsh=eW45OXFtZmtkdjE4&utm_source=qr" target="_blank" rel="noopener">
+    <div class="card-icon ic-ig">📸</div>
+    <div class="card-body">
+      <div class="card-title">Instagram — @youbishoppp</div>
+      <div class="card-desc">Lookbook, tenues &amp; inspirations mode</div>
+    </div>
+    <span class="card-arrow">›</span>
+  </a>
+
+  <a class="link-card animate" href="https://www.facebook.com/share/1BC5FaNdkm/?mibextid=wwXIfr" target="_blank" rel="noopener">
+    <div class="card-icon ic-fb">📘</div>
+    <div class="card-body">
+      <div class="card-title">Facebook — Y SHOP</div>
+      <div class="card-desc">Publications, arrivages &amp; promotions</div>
+    </div>
+    <span class="card-arrow">›</span>
+  </a>
+
+  <!-- SERVICES -->
+  <div class="section-title animate" style="margin-top:24px">Nos services</div>
+  <div class="services animate">
+    <div class="svc">
+      <div class="svc-icon">👔</div>
+      <div class="svc-name">Vêtements &amp; Accessoires</div>
+      <div class="svc-desc">Hommes &amp; Femmes · Toutes tailles</div>
+    </div>
+    <div class="svc">
+      <div class="svc-icon">⌚</div>
+      <div class="svc-name">Montres &amp; Gadgets</div>
+      <div class="svc-desc">Connectées &amp; tendance 2025</div>
+    </div>
+    <div class="svc">
+      <div class="svc-icon">🚚</div>
+      <div class="svc-name">Livraison Rapide</div>
+      <div class="svc-desc">Partout en Côte d'Ivoire · 24–48h</div>
+    </div>
+    <div class="svc">
+      <div class="svc-icon">🎯</div>
+      <div class="svc-name">Marketing Digital</div>
+      <div class="svc-desc">Pub &amp; contenus pour votre marque</div>
+    </div>
+  </div>
+
+  <!-- TRUST -->
+  <div class="trust-bar animate">
+    <div class="trust-icon">🔒</div>
+    <div class="trust-text">
+      <strong>Achat 100% sécurisé</strong><br>
+      Paiement à la livraison disponible. Retour facile sous 7 jours. Service client réactif via WhatsApp.
+    </div>
+  </div>
+
+  <!-- BOTTOM CTA -->
+  <div class="bottom-cta animate">
+    <a href="https://wa.me/message/KPAXBI3EGUOAC1" target="_blank" rel="noopener">💬 Commander via WhatsApp</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="animate">
+    <div class="footer-logo">Y <span>SHOP</span></div>
+    <div class="footer-links">
+      <a href="https://yshopp.store/collections" target="_blank">Boutique</a>
+      <a href="https://www.instagram.com/youbishoppp" target="_blank">Instagram</a>
+      <a href="https://www.facebook.com/share/1BC5FaNdkm/" target="_blank">Facebook</a>
+    </div>
+    <p>© 2025 Y SHOP · Style &amp; Élégance 🇨🇮</p>
+  </footer>
+
+</div>
+<script>
+const els = document.querySelectorAll('.animate');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.1 });
+els.forEach(el => io.observe(el));
+</script>
+</body>
+</html>
